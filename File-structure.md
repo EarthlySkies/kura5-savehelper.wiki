@@ -13,5 +13,5 @@ This is the location where all of the user-created backup saves will be stored. 
 The default location for the backup directory is set as the Kura5's "Player.log" output directory.
 This will ensure that players moving their Kura5 data will carry their backup saves with them.
 The location will also result in minimal unnecessary filesystem cluttering.
-- `%APPDATA%\LocalLow\Kura5 Devs\Kura5\Savehelper` when on Windows NT -based platforms
-- `~/.config/unity3d/Kura Devs/Kura5/Savehelper` when on UNIX-based platforms
+- `%APPDATA%\LocalLow\Kura5 Devs\Kura5\Savehelper` on Windows NT -based platforms
+- `~/.config/unity3d/Kura Devs/Kura5/Savehelper` on UNIX-based platforms
