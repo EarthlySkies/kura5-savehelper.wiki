@@ -1,0 +1,5 @@
+- 0 = program completed execution successfully
+- 1 = an uncaught exception occurred
+- 2 = one or more of the configuration files could not be found
+- 3 = not launched inside a valid Kura5 directory
+- 4 = permission error during file/directory creation
